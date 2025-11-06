@@ -1,0 +1,211 @@
+fileFormatVersion: 2
+guid: cd10aa054efa6a64abc0e64869bec86b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2741725016697607302
+    second: bicyle_0
+  - first:
+      213: 3412765824476943223
+    second: bicyle_1
+  - first:
+      213: -7071787446743047458
+    second: bicyle_2
+  - first:
+      213: -4382973251865737867
+    second: bicyle_3
+  - first:
+      213: -4660875544027199119
+    second: bicyle_4
+  - first:
+      213: 825894921095250841
+    second: bicyle_5
+  - first:
+      213: -684552786835075440
+    second: bicyle_6
+  - first:
+      213: -5528177613837014539
+    second: bicyle_7
+  - first:
+      213: 216956955297979363
+    second: bicyle_8
+  - first:
+      213: 3562420429485089039
+    second: bicyle_9
+  - first:
+      213: 8413735850657297888
+    second: bicyle_10
+  - first:
+      213: -113171481262345628
+    second: bicyle_11
+  - first:
+      213: -1999863629929366755
+    second: bicyle_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 590, y: 1000, z: 1640, w: 780}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: 0
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bicyle_9
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1001
+        width: 772
+        height: 1224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 7}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01ad009182407130800000000000000
+      internalID: 3562420429485089039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline:
+    - - {x: -909, y: 121}
+      - {x: -921, y: -501}
+      - {x: -135, y: -501}
+      - {x: -137, y: 57}
+      - {x: -144, y: 726}
+      - {x: -912, y: 714}
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bicyle_0: -2741725016697607302
+      bicyle_1: 3412765824476943223
+      bicyle_10: 8413735850657297888
+      bicyle_11: -113171481262345628
+      bicyle_12: -1999863629929366755
+      bicyle_13: 2097236104
+      bicyle_2: -7071787446743047458
+      bicyle_3: -4382973251865737867
+      bicyle_4: -4660875544027199119
+      bicyle_5: 825894921095250841
+      bicyle_6: -684552786835075440
+      bicyle_7: -5528177613837014539
+      bicyle_8: 216956955297979363
+      bicyle_9: 3562420429485089039
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

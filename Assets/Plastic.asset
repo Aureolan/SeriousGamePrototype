@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8f4f400315790f4794873e4e2953da2, type: 3}
+  m_Name: Plastic
+  m_EditorClassIdentifier: 
+  cardName: PlasticWaste
+  description: 
+  moveX: 0
+  moveY: 1
+  healthChange: -3
+  icon: {fileID: 6092525366413143040, guid: fc4849a282d32de42aca63ffa6c04c46, type: 3}
